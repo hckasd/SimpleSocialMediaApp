@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "82635223725",
+    "firebase_url": "https://simplesocialmediaapp-eb3d7-default-rtdb.firebaseio.com",
+    "project_id": "simplesocialmediaapp-eb3d7",
+    "storage_bucket": "simplesocialmediaapp-eb3d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:82635223725:android:2eec4577278cad46954c24",
+        "android_client_info": {
+          "package_name": "com.example.simplesocialmediaapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUPRwZtVMybrl82i1Y1sjxZo76MvN9z-E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
